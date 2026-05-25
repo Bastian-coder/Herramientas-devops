@@ -7,7 +7,7 @@ on:
 env:
   DOCKERHUB_NAMESPACE: basticoder21
   AWS_REGION: us-east-1
-  BACKEND_INSTANCE_ID: i-06d25a808f79ce...   # ID de ec2-app → reemplazar con el ID real
+  BACKEND_INSTANCE_ID: i-06d25a808f79cea4e   # ID de ec2-app → reemplazar con el ID real
   BACKEND_APP_DIR: /home/ec2-user/backend
 
 jobs:
