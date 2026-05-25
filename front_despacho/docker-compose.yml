@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  frontend:
+    image: basticoder21/front-despacho:latest
+    container_name: frontend
+    ports:
+      - "80:80"
+    restart: always
